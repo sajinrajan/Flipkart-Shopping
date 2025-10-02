@@ -1,0 +1,690 @@
+/* Header Container */
+.head-seciton {
+    width: 100%;
+    height: 70px;
+    background-color: #2874f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container-head {
+    width: 90%;
+    max-width: 1200px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    width: 75px;
+    height: 20px;
+    margin-right: 8px;
+}
+.plus {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 500;
+    color: #fff;
+}
+.plus span {
+    color: #ffe500;
+    margin: 0 3px;
+}
+.plus img {
+    width: 12px;
+    height: 12px;
+}
+
+/* Search Bar */
+.search-itms {
+    display: flex;
+    flex: 1;
+    max-width: 500px;
+    margin: 0 15px;
+}
+.itms {
+    flex: 1;
+    height: 36px;
+    padding: 0 12px;
+    border: none;
+    outline: none;
+}
+.icon {
+    width: 44px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+}
+.navbar a {
+    color: #fff;
+    margin-left: 20px;
+    font-size: 14px;
+    text-decoration: none;
+}
+.heada {
+    color: #fff;
+    font-weight: 600;
+    margin-left: 20px;
+}
+
+/* Mobile Hamburger Menu */
+.mobile-menu {
+    display: none;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Default hidden */
+.mobile-responsive {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    background: #2874f0;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Links inside */
+.mobile-responsive a,
+.mobile-responsive .heada {
+    color: #fff;
+    margin: 10px 0;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+/* Active state (when toggled on) */
+.mobile-responsive.active {
+    display: flex;
+}
+
+/* Show toggle button only on mobile */
+.menu-toggle {
+    display: none;
+    font-size: 22px;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 15px;
+}
+/* ------------------------------
+   Responsive Styles
+------------------------------- */
+
+/* Tablets and below */
+@media (max-width: 992px) {
+    .search-itms {
+        max-width: 300px;
+    }
+}
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar {
+        display: none; /* hide desktop navbar */
+    }
+    .mobile-menu {
+        display: block; /* show hamburger */
+    }
+    .search-itms {
+        max-width: 200px;  /* give search some space */
+        flex: 1;           /* let it grow */
+    }
+    .menu-toggle {
+        display: block; /* show hamburger button */
+        font-size: 22px;
+        color: #fff;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .logo img {
+        width: 30px;
+    }
+    .search-itms {
+        max-width: 140px;  /* keep it usable */
+        flex: 1;
+        margin: 0 5px;
+
+    }
+    .search-itms input{
+        font-size: 12px;
+        padding: 0 8px;
+        height: 30px;
+        max-width: 90px;
+
+      
+    }
+      .search-itms i {
+        height: 20px;
+        max-width: 90px;
+        }
+        .icon {
+            width: 30px;
+            height: 30px;
+        }
+    .plus {
+        display: none; /* hide "Explore Plus" for very small screens */
+    }
+}
+
+/* Section container */
+.sec1 {
+    width: 100%;
+    background: #ffffff; /* background color */
+    padding: 10px 0;
+    overflow-x: auto; /* horizontal scroll on small screens */
+    scrollbar-width: thin; /* optional: thinner scrollbar for Firefox */
+}
+
+/* Flex container for items */
+.sec1-contents {
+    display: flex;
+    gap: 15px; /* space between items */
+    padding: 0 10px;
+    min-width: max-content; /* prevents wrapping and keeps scroll */
+    align-items: center;
+}
+
+/* Individual category box */
+.sec-size {
+    flex: 0 0 auto; /* prevents shrinking */
+    width: 100px;
+    text-align: center;
+    cursor: pointer; /* optional: hover effect */
+    transition: transform 0.2s;
+}
+
+.sec-size:hover {
+    transform: scale(1.05); /* subtle zoom on hover */
+}
+
+.sec-size img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.sec-size h5 {
+    font-size: 13px;
+    margin-top: 5px;
+    color: #000000;
+    white-space: nowrap; /* prevents text wrap */
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+    .sec-size {
+        width: 90px;
+    }
+    .sec-size img {
+        width: 50px;
+        height: 50px;
+    }
+    .sec-size h5 {
+        font-size: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sec-size {
+        width: 80px;
+    }
+    .sec-size img {
+        width: 45px;
+        height: 45px;
+    }
+    .sec-size h5 {
+        font-size: 11px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .sec-size {
+        width: 70px;
+    }
+    .sec-size img {
+        width: 40px;
+        height: 40px;
+    }
+    .sec-size h5 {
+        font-size: 10px;
+    }
+}
+
+
+/* Banner Section */
+.sec2 {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.sec2 img {
+    width: 100%;
+    height: auto; 
+    display: block; 
+    max-height: 380px; 
+    object-fit: cover; 
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .sec2 img {
+        max-height: 400px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sec2 img {
+        max-height: 550px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .sec2 img {
+        max-height: 280px;
+    }
+}
+
+
+
+/* Banner Section */
+.sec2 {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.sec2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    max-height: 380px;
+}
+
+/* Product Section */
+.sec3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 10px;
+    background: #fff;
+}
+
+.s3-items {
+    flex: 0 0 200px; /* default card width */
+    text-align: center;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.s3-items:hover {
+    transform: translateY(-5px);
+}
+
+.s3-items img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.s3-items h5 {
+    font-size: 14px;
+    margin: 8px 0 4px;
+}
+
+.s3-items h6 {
+    font-size: 13px;
+    color: #ff5722;
+    margin-bottom: 4px;
+}
+
+.s3-items p {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Special background card */
+.s3-items.bg {
+    background: #2874f0;
+    color: #fff;
+    padding: 20px;
+}
+
+.s3-items.bg h5, .s3-items.bg p {
+    color: #fff;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .s3-items {
+        flex: 0 0 150px;
+    }
+
+    .s3-items img {
+        height: 120px;
+    }
+
+    .s3-items h5 {
+        font-size: 13px;
+    }
+
+    .s3-items h6 {
+        font-size: 12px;
+    }
+
+    .s3-items p {
+        font-size: 11px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sec3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .s3-items {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .s3-items img {
+        height: 120px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .s3-items img {
+        height: 100px;
+    }
+
+    .s3-items h5 {
+        font-size: 12px;
+    }
+
+    .s3-items h6 {
+        font-size: 11px;
+    }
+
+    .s3-items p {
+        font-size: 10px;
+    }
+}
+
+
+
+
+
+/* Product Section - Home & Kitchen */
+.sec3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 10px;
+    background: #fff;
+}
+
+.s3-items {
+    flex: 0 0 200px; /* default card width */
+    text-align: center;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+
+.s3-items:hover {
+    transform: translateY(-5px);
+}
+
+.s3-items img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.s3-items h5 {
+    font-size: 14px;
+    margin: 8px 0 4px;
+}
+
+.s3-items h6 {
+    font-size: 13px;
+    color: #ff5722;
+    margin-bottom: 4px;
+}
+
+.s3-items p {
+    font-size: 12px;
+    color: #555;
+}
+
+/* Special background card */
+.s3-items.bg2 {
+    background: #2874f0;
+    color: #fff;
+    padding: 20px;
+}
+
+.s3-items.bg2 h5, .s3-items.bg2 p {
+    color: #fff;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .s3-items {
+        flex: 0 0 150px;
+    }
+
+    .s3-items img {
+        height: 120px;
+    }
+
+    .s3-items h5 {
+        font-size: 13px;
+    }
+
+    .s3-items h6 {
+        font-size: 12px;
+    }
+
+    .s3-items p {
+        font-size: 11px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .sec3 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .s3-items {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .s3-items img {
+        height: 120px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .s3-items img {
+        height: 100px;
+    }
+
+    .s3-items h5 {
+        font-size: 12px;
+    }
+
+    .s3-items h6 {
+        font-size: 11px;
+    }
+
+    .s3-items p {
+        font-size: 10px;
+    }
+}
+
+
+/* Footer */
+.end {
+    width: 100%;
+    background: #172337;
+    color: #fff;
+    padding-top: 40px;
+}
+
+.end-cont {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.foot-col {
+    flex: 1 1 200px; /* flexible width with a minimum */
+    margin-bottom: 20px;
+}
+
+.foot-col h5 {
+    color: #878787;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.foot-col p {
+    font-size: 12px;
+    line-height: 20px;
+    color: #fff;
+}
+
+.lftline {
+    border-left: 1px solid #878787;
+    padding-left: 20px;
+}
+
+/* Bottom list */
+.btm-lst {
+    border-top: 1px solid #878787;
+    padding: 20px 10px;
+}
+
+.btm-lst ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.btm-lst ul li {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btm-lst ul li img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .foot-col {
+        flex: 1 1 45%;
+    }
+    .lftline {
+        border-left: none;
+        padding-left: 0;
+        margin-top: 10px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .end-cont {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .foot-col {
+        width: 100%;
+    }
+
+    .btm-lst ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btm-lst ul li {
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .foot-col h5 {
+        font-size: 12px;
+    }
+
+    .foot-col p {
+        font-size: 11px;
+        line-height: 18px;
+    }
+
+    .btm-lst ul li {
+        font-size: 12px;
+        gap: 3px;
+    }
+
+    .btm-lst ul li img {
+        width: 16px;
+        height: 16px;
+    }
+}
